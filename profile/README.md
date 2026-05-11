@@ -36,9 +36,9 @@ Todos os códigos de apoio às aulas serão disponibilizados em repositórios ne
 - [x] Introdução à P.O.O
 - [x] Programação com Classes: ArrayList e coleções dinâmicas
 - [x] Programação com Classes: Enumerações, Datas e Números
+- [x] Classes Compostas
 
 ### A abordar
-- [ ] Classes Compostas
 - [ ] Herança, Classes abstratas e Interfaces
 - [ ] GUI - Interfaces Gráficas com o Utilizador
 - [ ] Criação de Componentes
