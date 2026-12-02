@@ -66,7 +66,7 @@ Ou:
 - [IDE recomendada: Apache NetBeans](https://netbeans.apache.org/front/main/download/)
 
 ---
-## Bibliografica da U.C
+## Bibliografia da U.C
 
 - [Oracle Documentation. The Java Tutorials.](https://docs.oracle.com/javase/tutorial/)
 - Horstmann, Cay (2022). Core Java Volume 1 e 2 - Fundamentals. (Vol. I).USA: Oracle
